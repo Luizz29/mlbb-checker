@@ -1,0 +1,79 @@
+=== LOGIN PAYLOAD STRUCT ===
+{
+ "0": 96505358,
+ "1": "UTwMsdp9196IKo0INrr+NNGufh6iJ2ZAq5fjXUvYCy3c3U2bSI+tsqNKzU4I7kq0AQ==",
+ "2": {
+  "0": 2227,
+  "1": "s2227",
+  "3": 1
+ },
+ "7": "43.173.1.4",
+ "9": "ID",
+ "10": 1795375670702,
+ "13": 2,
+ "15": "Tencent Cloud Computing (Beijing) Co. Ltd.",
+ "16": {
+  "sLoginConfigLevel_27": "1|14056;14056;6986|1265586367;1975201517;1265586367 ",
+  "sLoginConfigLevel_5": "1/1",
+  "sLoginReportLevel_13": "1",
+  "sLogin_IsMiniPatchCompressMode": "all|1|all",
+  "sLogin_MiniPatchCheckResInterval": "all|57000|all|863999",
+  "sLogin_PatchFileSkip": "A|57000-57999|A|0"
+ },
+ "19": 1504883513,
+ "20": [
+  {
+   "0": 2227,
+   "1": 1504883565,
+   "2": 4,
+   "3": 1,
+   "4": 1,
+   "5": 119,
+   "7": "SG",
+   "8": [
+    "60_SeasonHeroPool_2?",
+    "70_prod_mlbbrec_observe_20260325?",
+    "70_prod_mlbbrec_approved_20260326?",
+    "70_prod_mlbbrec_buy_filter_strategy_20260326?",
+    "70_prod_mlbbrec_minibuy_filter_strategy_20260326?",
+    "88_256grading5lite_oldplayer?test2",
+    "88_noresinbattlecpp_old?",
+    "88_FreeskinDL_oldplayer?",
+    "88_LaneEcologyActivity_NEWBIE_GOGOGO?",
+    "88_enter_battle_cory_4?test2",
+    "16_ai_recommandation_onlym2_oldplayer?",
+    "16_SeasonHeroPool?",
+    "16_reddots1?",
+    "16_LowResOrder_new0928?",
+    "16_enter_battle_cory?",
+    "16_LoginTimeOptimize?",
+    "16_LowResOrder_new1020?",
+    "16_LowResOrder_new1112?"
+   ]
+  }
+ ],
+ "21": -28800,
+ "26": "cHABAUMBMEQBMIBBJdjysKnduVrVtLqxCKBNtvjL2fg8HvOveIGTCJrmb7Mjt8yJgANCKDgzZmVmMzFjZjkwZjg5MTA1OTE5NzkzNTgyYjNlNDIyMmYxYjI0YzaA",
+ "27": "2c6cd3151c96179210672e2360dc8f14",
+ "28": {
+  "37": "1",
+  "54": "0;9;9;9;0;2;15;0;0;0;2500;8000;2000;10;0;9;5000;40000;0;1;0;60480;0;0;0;0;0;0;0;0",
+  "60": "1",
+  "79": "1;128",
+  "83": "1,1,700,0,0,0,1,1,0,0,1",
+  "90": "1",
+  "104": "18",
+  "126": "999|-48,238,257,263,264,265,259",
+  "150": "1;8.3;;;25",
+  "184": "0",
+  "192": "1;0",
+  "196": "1",
+  "221": "1",
+  "230": "3",
+  "248": "0"
+ },
+ "37": 1
+}
+=== TS CANDIDATES 2016..2027 ===
+.19 = 1504883513 -> 2017-09-08 15:11:53 UTC
+.20[0].1 = 1504883565 -> 2017-09-08 15:12:45 UTC

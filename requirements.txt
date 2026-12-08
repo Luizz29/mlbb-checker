@@ -1,0 +1,6 @@
+aiogram==3.33.0
+requests==2.34.2
+python-dotenv==1.2.4
+# Opsional (hanya untuk riset protokol game self-host, bukan untuk bot):
+# zstandard==0.25.0
+# pycryptodome==4.6.0

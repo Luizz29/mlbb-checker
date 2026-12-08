@@ -1,0 +1,3 @@
+[login] ok= True aid= 96505358 zone= 2227 skey= ZUOV68T9Gh4vNh+NXNfT80qOZiEb8B ban= Unknown
+[gs] 161.202.213.78 30103
+[gs] handshake ok
